@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "damagevignette",
+  "version": "${version}",
+  "name": "DamageVignette (UNOFFICIAL)",
+  "description": "Displays a red vignette when the player is low on health.",
+  "authors": ["Octol1ttle"],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/damagevignette",
+    "sources": "https://github.com/JustHari01/DamageVignette-1.21.1-Fabric-Port"
+  },
+  "license": "MIT",
+  "icon": "assets/damagevignette/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["ru.octol1ttle.damagevignette.fabric.DamageVignetteFabric"]
+  },
+  "mixins": ["damagevignette.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}
