@@ -9,7 +9,6 @@ This compatibility port brings Octol1ttle's DamageVignette 3.0.0 to Minecraft Ja
 - Fabric API for Minecraft 1.21.1
 - Java 21
 
-Install the JAR in the client `mods` folder. The port preserves the upstream health vignette and texture. The unused air and hunger vignette classes remain unregistered as in the upstream version.
 
 ## Credits and license
 
